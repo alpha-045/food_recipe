@@ -1,0 +1,26 @@
+article{
+  overflow: hidden;
+
+ width: 80%;
+ margin-left: auto;
+ margin-right: auto;
+ border: 5px solid yellow;
+ margin-top: 10px;
+ font-size: large;
+ font-weight: bolder;
+ color: yellow;
+}
+img{
+    width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover; 
+  border-radius: 10px; 
+}
+article ul{
+   list-style-type: '==>';
+}
+h1{
+    color: yellowgreen;
+    font-size: 30px;
+}
